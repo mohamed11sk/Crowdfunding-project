@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create campaign — Fundrise</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Outfit:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11.14.5/dist/sweetalert2.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="index.html" class="logo" aria-label="Fundrise home">
+          <span class="logo-mark">◇</span>
+          Fundrise
+        </a>
+        <nav class="nav-links" aria-label="Main">
+          <a href="index.html">Discover</a>
+          <a href="login.html" class="hidden" data-nav-guest>Sign in</a>
+          <a href="dashboard.html" class="hidden" data-nav-user>Dashboard</a>
+          <a href="create.html" class="is-active hidden" data-nav-user>Create</a>
+          <a href="admin.html" class="hidden" data-nav-admin>Admin</a>
+          <a href="#" id="nav-logout" class="hidden" data-nav-user>Log out</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <div class="container" style="max-width: 640px">
+        <h1>Create a campaign</h1>
+        <p class="text-muted">Submit your project for review. Approved campaigns appear on Discover.</p>
+
+        <form id="create-form" class="auth-card" style="margin-top: 1.5rem; padding: 1.75rem">
+          <div class="input-group">
+            <label for="campaign-title">Title</label>
+            <input type="text" id="campaign-title" required minlength="3" maxlength="120" />
+          </div>
+          <div class="input-group">
+            <label for="campaign-short">Short description</label>
+            <textarea id="campaign-short" required minlength="10" maxlength="280" rows="3"></textarea>
+          </div>
+          <div class="input-group">
+            <label for="campaign-desc">Full description</label>
+            <textarea id="campaign-desc" required minlength="20" rows="8"></textarea>
+          </div>
+          <div class="input-group">
+            <label for="campaign-goal">Funding goal (USD)</label>
+            <input type="number" id="campaign-goal" min="1" step="1" required />
+          </div>
+          <div class="input-group">
+            <label for="campaign-deadline">Deadline</label>
+            <input type="date" id="campaign-deadline" required />
+          </div>
+          <div class="input-group">
+            <label for="campaign-image">Cover image (Base64 only)</label>
+            <input type="file" id="campaign-image" accept="image/*" required />
+            <span class="text-muted" style="font-size: 0.8rem">
+              The file is read locally and stored only as a Base64 <code>data:image/…</code> string in JSON — no image URLs.
+            </span>
+            <div id="image-preview"></div>
+          </div>
+          <p id="create-error" class="input-error" role="alert"></p>
+          <button type="submit" class="btn btn-primary btn-block">Submit campaign</button>
+        </form>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© Fundrise demo</div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.14.5/dist/sweetalert2.all.min.js"></script>
+    <script src="js/notifications.js"></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

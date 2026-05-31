@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Campaign — Fundrise</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Outfit:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11.14.5/dist/sweetalert2.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="index.html" class="logo" aria-label="Fundrise home">
+          <span class="logo-mark">◇</span>
+          Fundrise
+        </a>
+        <nav class="nav-links" aria-label="Main">
+          <a href="index.html">Discover</a>
+          <a href="login.html" data-nav-guest>Sign in</a>
+          <a href="dashboard.html" class="hidden" data-nav-user>Dashboard</a>
+          <a href="create.html" class="hidden" data-nav-user>Create</a>
+          <a href="admin.html" class="hidden" data-nav-admin>Admin</a>
+          <a href="#" id="nav-logout" class="hidden" data-nav-user>Log out</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <div class="container" id="campaign-detail">
+        <p id="campaign-status-banner" class="status-banner hidden" role="status"></p>
+
+        <h1 id="detail-title" class="mb-0">Loading…</h1>
+        <p class="text-muted mt-1"><a href="index.html">← Back to discover</a></p>
+
+        <div class="detail-layout" style="margin-top: 1.5rem">
+          <div>
+            <div id="detail-image" class="detail-hero-img skeleton" style="min-height: 200px"></div>
+            <div id="detail-stats" class="stats-row"></div>
+            <div id="detail-progress"></div>
+            <div id="detail-desc" class="detail-body" style="margin-top: 1.5rem"></div>
+          </div>
+
+          <aside class="donate-panel">
+            <h3>Support this project</h3>
+            <form id="donate-form">
+              <div class="input-group">
+                <label for="donate-amount">Amount (USD)</label>
+                <input type="number" id="donate-amount" min="1" step="1" placeholder="25" />
+              </div>
+              <p id="donate-error" class="input-error" role="alert"></p>
+              <button type="submit" class="btn btn-primary btn-block">Donate</button>
+            </form>
+
+            <h3 style="margin-top: 2rem; margin-bottom: 0.75rem">Recent pledges</h3>
+            <ul id="donations-list" class="donations-list"></ul>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© Fundrise demo</div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.14.5/dist/sweetalert2.all.min.js"></script>
+    <script src="js/notifications.js"></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

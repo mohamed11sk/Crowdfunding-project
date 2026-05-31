@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign in — Fundrise</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Outfit:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11.14.5/dist/sweetalert2.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="index.html" class="logo" aria-label="Fundrise home">
+          <span class="logo-mark">◇</span>
+          Fundrise
+        </a>
+        <nav class="nav-links" aria-label="Main">
+          <a href="index.html">Discover</a>
+          <a href="login.html" class="is-active" data-nav-guest>Sign in</a>
+          <a href="dashboard.html" class="hidden" data-nav-user>Dashboard</a>
+          <a href="create.html" class="hidden" data-nav-user>Create</a>
+          <a href="admin.html" class="hidden" data-nav-admin>Admin</a>
+          <a href="#" id="nav-logout" class="hidden" data-nav-user>Log out</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <div class="container auth-layout">
+        <div class="auth-card">
+          <div class="auth-tabs" role="tablist">
+            <button type="button" class="auth-tab is-active" id="tab-login" role="tab">Sign in</button>
+            <button type="button" class="auth-tab" id="tab-register" role="tab">Register</button>
+          </div>
+
+          <form id="form-login" class="auth-form" autocomplete="on">
+            <h2>Welcome back</h2>
+            <div class="input-group">
+              <label for="login-email">Email</label>
+              <input type="email" id="login-email" name="email" required />
+            </div>
+            <div class="input-group">
+              <label for="login-password">Password</label>
+              <input type="password" id="login-password" name="password" required />
+            </div>
+            <p id="login-error" class="input-error" role="alert"></p>
+            <button type="submit" class="btn btn-primary btn-block">Sign in</button>
+            <p class="text-muted mt-1" style="font-size: 0.85rem">
+              Demo admin: <strong>admin@example.com</strong> / <strong>admin123</strong>
+            </p>
+          </form>
+
+          <form id="form-register" class="auth-form hidden" autocomplete="on">
+            <h2>Create an account</h2>
+            <div class="input-group">
+              <label for="reg-name">Full name</label>
+              <input type="text" id="reg-name" name="name" required minlength="2" />
+            </div>
+            <div class="input-group">
+              <label for="reg-email">Email</label>
+              <input type="email" id="reg-email" name="email" required />
+            </div>
+            <div class="input-group">
+              <label for="reg-password">Password</label>
+              <input type="password" id="reg-password" name="password" required minlength="6" />
+            </div>
+            <p id="register-error" class="input-error" role="alert"></p>
+            <button type="submit" class="btn btn-primary btn-block">Register</button>
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© Fundrise demo</div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.14.5/dist/sweetalert2.all.min.js"></script>
+    <script src="js/notifications.js"></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

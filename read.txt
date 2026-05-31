@@ -1,0 +1,157 @@
+You are a senior frontend engineer.
+
+Build a complete, professional, responsive Crowdfunding Platform frontend using only:
+HTML5, CSS3, and Vanilla JavaScript (ES6+).
+Do NOT use any frameworks (no React, Vue, Bootstrap, etc.).
+
+---
+
+🎯 PROJECT OVERVIEW:
+Create a crowdfunding website where users can create campaigns and donate to others.
+
+---
+
+🧩 PAGES REQUIRED:
+
+1. Home Page (Guest View)
+
+* Show approved campaigns only
+* Campaign cards must include:
+
+  * Image
+  * Title
+  * Short description
+  * Progress bar (raised / goal)
+  * Donate button
+* Search bar (filter campaigns)
+* Responsive grid layout
+
+2. Campaign Details Page
+
+* Large image
+* Full description
+* Goal amount
+* Raised amount
+* Progress bar
+* Donate input + button
+* List of recent donations
+
+3. Login / Register Page
+
+* Simple form UI
+* Store user in JSON server (no real auth required)
+* Validate inputs
+
+4. User Dashboard
+
+* Show "My Campaigns"
+* Show "My Donations"
+* Button to create new campaign
+
+5. Create Campaign Page
+
+* Form with:
+
+  * Title
+  * Description
+  * Goal
+  * Deadline
+  * Image upload (stored as Base64 data URL only — no external image URLs)
+* Submit to JSON server
+
+6. Admin Dashboard
+
+* Table of users (with block button)
+* Table of campaigns (approve / reject / delete)
+* Clean UI layout
+
+---
+
+⚙️ FUNCTIONAL REQUIREMENTS:
+
+* Use fetch() for all API calls
+
+* Connect to JSON Server endpoints:
+
+  * /users
+  * /campaigns
+  * /pledges
+
+* Implement full CRUD:
+
+  * GET (fetch data)
+  * POST (create)
+  * PATCH (update)
+  * DELETE (remove)
+
+* Filter:
+
+  * Show only approved campaigns for guests
+  * Sort by deadline
+
+---
+
+🎨 UI/UX REQUIREMENTS:
+
+* Clean modern design inspired by platforms like Kickstarter and GoFundMe
+* Fully responsive (mobile, tablet, desktop)
+* Use Flexbox and CSS Grid
+* Smooth hover effects and transitions
+* Buttons with clear states (hover, active)
+* Progress bar with percentage
+* Use consistent color palette
+* Sticky navbar
+* Loading states (simple spinner or text)
+
+---
+
+📁 PROJECT STRUCTURE:
+
+* index.html
+* campaign.html
+* login.html
+* dashboard.html
+* admin.html
+* create.html
+* css/style.css
+* js/main.js
+
+---
+
+💡 EXTRA FEATURES (IMPORTANT):
+
+* Store logged-in user in localStorage
+
+* Protect dashboard (redirect if not logged in)
+
+* Simple role system:
+
+  * user
+  * admin
+
+* Fake payment confirmation popup
+
+* Toast notifications (success / error)
+
+---
+
+📱 RESPONSIVENESS:
+
+* Mobile-first design
+* Grid → 1 column on mobile
+* 2 columns on tablet
+* 3–4 columns on desktop
+
+---
+
+🚀 OUTPUT:
+
+* Provide clean, well-structured code
+* Separate HTML, CSS, JS files
+* Add comments for clarity
+* Ensure everything is working with JSON Server
+
+---
+
+Make the UI look premium and modern, not basic.
+Focus on real-world usability and clean layout.

@@ -1,0 +1,12 @@
+{
+  "name": "crowdfunding-platform",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "server": "json-server --watch database.json --port 3000",
+    "serve": "npx --yes http-server . -p 8080 -c-1"
+  },
+  "devDependencies": {
+    "json-server": "^0.17.4"
+  }
+}

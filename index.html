@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fundrise — Discover campaigns</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Outfit:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11.14.5/dist/sweetalert2.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="index.html" class="logo" aria-label="Fundrise home">
+          <span class="logo-mark">◇</span>
+          Fundrise
+        </a>
+        <nav class="nav-links" aria-label="Main">
+          <a href="index.html" class="is-active">Discover</a>
+          <a href="login.html" data-nav-guest>Sign in</a>
+          <a href="dashboard.html" class="hidden" data-nav-user>Dashboard</a>
+          <a href="create.html" class="hidden" data-nav-user>Create</a>
+          <a href="admin.html" class="hidden" data-nav-admin>Admin</a>
+          <a href="#" id="nav-logout" class="hidden" data-nav-user>Log out</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <div class="container">
+        <section class="hero">
+          <span class="hero-badge">Community funding</span>
+          <h1>Bring ideas to life</h1>
+          <p class="lead">
+            Back projects you believe in. Transparent goals, real progress, and a calm place to discover what’s next.
+          </p>
+        </section>
+
+        <div class="toolbar">
+          <div class="search-wrap">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <label for="campaign-search" class="hidden">Search campaigns</label>
+            <input
+              type="search"
+              id="campaign-search"
+              placeholder="Search by title or description…"
+              autocomplete="off"
+            />
+          </div>
+        </div>
+
+        <!-- Filled by main.js: approved campaigns, sorted by deadline -->
+        <div id="campaign-grid" class="campaign-grid grid-wide" aria-live="polite"></div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© Fundrise demo · HTML, CSS &amp; JavaScript · JSON Server</div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.14.5/dist/sweetalert2.all.min.js"></script>
+    <script src="js/notifications.js"></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
